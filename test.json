@@ -1,0 +1,13 @@
+[{
+    "name": "company-A",
+    "isHiring": false
+},
+{
+    "name": "company-B",
+    "isHiring": true
+},
+{
+    "name": "company-C",
+    "isHiring": true
+}
+]
