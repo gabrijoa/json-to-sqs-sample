@@ -26,7 +26,7 @@ O script `sqs.py`realiza as seguintes ações:
 
 1.  **Clone o Repositório:**
     ```bash
-    git clone [https://github.com/gabrijoa/JSON-TO-SQS-SAMPLE.git](https://github.com/gabrijoa/JSON-TO-SQS-SAMPLE.git)
+    git clone https://github.com/gabrijoa/JSON-TO-SQS-SAMPLE.git
     cd JSON-TO-SQS-SAMPLE
     ```
 
