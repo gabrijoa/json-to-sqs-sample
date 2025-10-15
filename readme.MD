@@ -49,4 +49,4 @@ O script `sqs.py`realiza as seguintes ações:
 Para rodar o script, execute o seguinte comando no seu terminal:
 
 ```bash
-python send_to_sqs.py
+python sqs.py
